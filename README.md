@@ -123,7 +123,7 @@ As of November 2026, each is being fixed.
 - **Evals**: no public harness yet; farmland-acquisition-map gets a golden output first.
 - **diligence-rooms**: parses model JSON with a regex, defaults its fast lane to a frontier model, has an agent recheck figures where pit-wall uses a code tie-out, and doesn't log tokens or cost.
 - **farmland-acquisition-map**: the hold-out isn't time-split; the price-agreement test fires on two of three methods and is now labelled that way.
-- **pit-wall**: the number check misses small integers and numbers written as words.
+- **pit-wall**: the number check now reads scale words, percent, currency and numbers spelled out from ten up; it still skips small integers and words below ten, and reads only the top of a range.
 - **Reproducibility**: two repos lack a lockfile; none has linter configuration. (CI runs the tests in all six repos.)
 
 ## 14. Sources

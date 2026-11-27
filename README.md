@@ -72,7 +72,7 @@ Example: on 26 October an empty recipient list passed chief-of-staff-agent's sen
 
 - **No arithmetic by a model.** Figures come from Python or SQL. When a model proposes a calculation, code redoes it (`recheckCalc` in diligence-rooms).
 - **Re-runnable loads.** farmland-acquisition-map resumes fetches from `.done` markers and refetches by ID when paging comes up short.
-- **Reconciliation.** Rows in equal rows out plus rows dropped with a reason; a county count mismatch stops the build.
+- **Reconciliation.** Rows in equal rows out plus rows dropped with a reason; a county count more than 2% (or five rows) off the published total stops the build.
 - **Matching ladder.** Exact keys, rules, guarded fuzzy matching, then a person. Every owner merge and refusal is logged with a reason; an ambiguous LLC gets no people rather than a guess.
 - **Lineage.** Every row carries its source.
 
@@ -119,12 +119,12 @@ My own sense of speed is not evidence. Tests passing, defects caught and time to
 
 As of November 2026, each is being fixed.
 
-- **History**: one commit per repo, because the private history held secrets or client data.
+- **History**: each repo starts from one commit, because the private history held secrets or client data; every change since is its own commit.
 - **Evals**: no public harness yet; farmland-acquisition-map gets a golden output first.
 - **diligence-rooms**: parses model JSON with a regex, defaults its fast lane to a frontier model, has an agent recheck figures where pit-wall uses a code tie-out, and doesn't log tokens or cost.
-- **farmland-acquisition-map**: the fetch tolerates a 2% shortfall; the hold-out isn't time-split; "three methods agree" fires on two.
+- **farmland-acquisition-map**: the hold-out isn't time-split; the price-agreement test fires on two of three methods and is now labelled that way.
 - **pit-wall**: the number check misses small integers and numbers written as words.
-- **Reproducibility**: two repos lack a lockfile; none has linter configuration. (CI now runs the tests in all five repos.)
+- **Reproducibility**: two repos lack a lockfile; none has linter configuration. (CI runs the tests in all six repos.)
 
 ## 14. Sources
 
